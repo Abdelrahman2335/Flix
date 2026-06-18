@@ -71,15 +71,12 @@ com.example.flix/
 │   └── MainActivity.kt
 ├── home/              # Home screen feature
 │   ├── data/          # Data layer (repositories, data sources)
-│   ├── domain/        # Domain layer (models, use cases)
 │   └── presentation/  # UI layer (ViewModels, Composables)
 ├── movie/             # Movie details feature
 │   ├── data/
-│   ├── domain/
 │   └── presentation/
 └── search/            # Search feature
     ├── data/
-    ├── domain/
     └── presentation/
 ```
 
@@ -216,32 +213,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-*Coming soon*
-
-## 🏗️ Architecture
-
-The project follows clean architecture principles with a modular structure:
-
-```
-app/
-└── src/main/java/com/example/flix/
-    ├── MainActivity.kt
-    ├── app/
-    │   └── home/
-    │       └── presentation/
-    │           └── view/
-    │               ├── screen/
-    │               │   └── HomeScreen.kt
-    │               └── component/
-    │                   ├── Appbar.kt
-    │                   ├── SearchField.kt
-    │                   └── HomeScreenContent.kt
-    └── ui/theme/
-        ├── Color.kt
-        ├── Theme.kt
-        └── Type.kt
-```
 
 ## 🚀 Getting Started
 
